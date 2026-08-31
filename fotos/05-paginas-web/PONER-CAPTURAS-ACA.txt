@@ -1,0 +1,15 @@
+CAPTURAS DE LOS SITIOS WEB
+==========================
+
+Nombres exactos que espera la pagina:
+
+  kingdom-in-action.jpg     kingdominactionfamily.org
+  fernando-aragon.jpg       fernandoaragonministries.com
+
+COMO SACAR LA CAPTURA
+En Chrome: abrir el sitio, F12, Ctrl+Shift+P, escribir "screenshot",
+elegir "Capture full size screenshot". Guarda la pagina entera.
+
+Si la pagina es muy larga, conviene recortar y dejar solo la parte de
+arriba: en la tarjeta se ve mejor una portada que un rollo interminable.
+Un alto de entre 800 y 1400px funciona bien.

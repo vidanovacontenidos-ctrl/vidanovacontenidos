@@ -1,0 +1,15 @@
+RECURSOS PARA DESCARGAR
+=======================
+
+Tres casilleros. Nombres exactos que espera la pagina:
+
+luts/vidanova-luts.zip            Las 3 LUTs .cube juntas en un zip
+presets/vidanova-presets.zip      Los 3 presets .xmp juntos en un zip
+curso/fotografia-desde-cero.pdf   El curso en PDF
+
+SI PREFERIS ARCHIVOS SUELTOS EN VEZ DE ZIP
+Avisame y cambio la extension en el codigo. Tambien se puede pasar de
+tres casilleros a seis, uno por archivo.
+
+PARA CAMBIAR LOS TEXTOS
+Los titulos y descripciones estan en el codigo, en la lista RECURSOS.

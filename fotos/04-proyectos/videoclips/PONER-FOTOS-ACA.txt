@@ -1,0 +1,6 @@
+Videoclips (Karen Lara y los que sumes)
+
+Para una tarjeta de proyecto hacen falta 3 fotos con estos nombres exactos:
+  col1-a.jpg        horizontal, va arriba a la izquierda
+  col1-b.jpg        horizontal, va abajo a la izquierda
+  col2-grande.jpg   vertical, es la mas grande y la que mas se ve

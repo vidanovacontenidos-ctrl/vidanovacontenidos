@@ -1,0 +1,34 @@
+VIDANOVACONTENIDOS — carpeta de fotos
+=====================================
+
+Cada carpeta corresponde a una seccion de la pagina. Poner los archivos
+con los nombres exactos que se indican y la pagina los toma sola.
+
+01-inicio/
+  hero.jpg          La foto grande del inicio. Vertical.
+
+02-marquee/
+  01.jpg a 10.jpg   Las dos filas que se cruzan al hacer scroll.
+                    Horizontales preferentemente. Se pueden sumar mas
+                    numeros correlativos (11, 12...) avisandome.
+
+03-sobre-mi/
+  01.jpg a 04.jpg   Las cuatro fotos chicas de las esquinas.
+                    01 arriba izq / 02 arriba der / 03 abajo izq / 04 abajo der
+
+04-proyectos/<nombre-del-proyecto>/
+  col1-a.jpg        Horizontal, arriba a la izquierda
+  col1-b.jpg        Horizontal, abajo a la izquierda
+  col2-grande.jpg   Vertical, la mas grande y la que mas se ve
+
+  Ya cargados:  experiencia-gospel-2025 / la-bandeja / ojos-en-jesus
+  Esperando:    cruzadas-evangelisticas / videoclips / capacitaciones
+
+05-paginas-web/
+  Capturas de pantalla de los sitios. Una por sitio, nombrada con el
+  nombre del sitio. En Chrome: F12, Ctrl+Shift+P, escribir "screenshot",
+  elegir "Capture full size screenshot".
+
+RESOLUCION
+Mandar el archivo mas grande que tengas. Yo lo reduzco y comprimo.
+Las de menos de 1200px de ancho se ven blandas en pantallas grandes.

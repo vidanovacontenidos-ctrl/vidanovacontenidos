@@ -1,0 +1,21 @@
+VIDEOS DE FONDO
+===============
+
+hero.mp4              Se reproduce detras del titulo VIDANOVA, al entrar.
+servicios.mp4         Se reproduce detras de la lista de servicios.
+
+hero-poster.jpg       Imagen fija que se ve mientras carga el video, y la
+servicios-poster.jpg  que se muestra a quien tenga desactivadas las
+                      animaciones en su sistema.
+
+PARA CAMBIAR UN VIDEO
+Reemplazar el archivo respetando el nombre exacto. Nada mas.
+
+RECOMENDACIONES
+- Formato MP4, codec H.264, sin audio (arranca en silencio igual).
+- 1280px de ancho alcanza y sobra. Mas grande solo hace que tarde en cargar.
+- Entre 8 y 15 segundos. El video se repite en loop, asi que conviene
+  que empiece y termine parecido para que el corte no se note.
+- Menos de 1 MB por archivo.
+- Si cambias el video, conviene actualizar tambien su poster: tiene que
+  ser un cuadro del mismo video.

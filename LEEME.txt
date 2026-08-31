@@ -1,0 +1,25 @@
+VIDANOVACONTENIDOS — sitio web
+==============================
+
+PARA VERLO
+Abrir index.html con doble clic.
+
+PARA PUBLICARLO
+Subir el contenido completo de esta carpeta al hosting. Sirve cualquiera
+que aloje archivos estaticos: Netlify, Vercel, GitHub Pages, Hostinger,
+o el hosting que ya tengas. No necesita base de datos ni servidor.
+En Netlify alcanza con arrastrar esta carpeta a la ventana del navegador.
+
+QUE HAY ADENTRO
+  index.html   La pagina.
+  app.js       El codigo. No tocar salvo que sepas lo que estas haciendo.
+  fotos/       Las fotos, ordenadas por seccion. Ver fotos/LEEME.txt
+  videos/      Los videos de fondo. Ver videos/LEEME.txt
+
+PARA CAMBIAR UNA FOTO O UN VIDEO
+Reemplazar el archivo respetando el nombre exacto. La pagina lo toma sola.
+Para cambiar textos, servicios, nombres de proyectos o el numero de
+WhatsApp hay que tocar el codigo: pasamelo y lo hago.
+
+WHATSAPP
+Todos los botones abren wa.me/5491125719820
